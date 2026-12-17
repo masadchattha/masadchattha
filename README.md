@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#-about-me">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Senior+iOS+Engineer+%F0%9F%93%B1;20+Apps+on+the+App+Store;8+Screen+Time+apps+%C2%B7+6+Apple+entitlements;iOS+%2B+Android%3A+one+engineer%2C+both+stores;Swift+%7C+SwiftUI+%7C+UIKit+%7C+Objective-C;Screen+Time+API+%7C+CoreML+%7C+WidgetKit;On-device+ML+%7C+KYC+%7C+Fintech;AI-assisted%3A+Claude+Code+daily;Published+Author+on+Apple+Books+%F0%9F%93%98;Open+to+Remote+%26+Relocation+%F0%9F%8C%8D" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Senior+iOS+Engineer+%F0%9F%93%B1;20+Apps+on+the+App+Store;10+Screen+Time+apps+%C2%B7+6+Apple+entitlements;iOS+%2B+Android%3A+one+engineer%2C+both+stores;Swift+%7C+SwiftUI+%7C+UIKit+%7C+Objective-C;Screen+Time+API+%7C+CoreML+%7C+WidgetKit;On-device+ML+%7C+KYC+%7C+Fintech;AI-assisted%3A+Claude+Code+daily;Published+Author+on+Apple+Books+%F0%9F%93%98;Open+to+Remote+%26+Relocation+%F0%9F%8C%8D" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@ Senior iOS engineer with **20 apps on the App Store**, 7 of them solo built, shi
 
 | What I get hired for | |
 |---|---|
-| 📵 **Screen Time API** | Family Controls, ManagedSettings, DeviceActivityMonitor, custom shields. **8 apps, 6 entitlement approvals from Apple.** [How I work on it →](https://asadchattha.com/screen-time-ios-developer/) |
+| 📵 **Screen Time API** | Family Controls, ManagedSettings, DeviceActivityMonitor, custom shields. **10 apps, 6 entitlement approvals from Apple.** [How I work on it →](https://asadchattha.com/screen-time-ios-developer/) |
 | 🧠 **On-device AI** | Core ML + Vision for e-passport NFC, face match and liveness ([IDVKit](https://github.com/masadchattha/IDVKit)), local LLM + RAG. Nothing leaves the phone |
 | 💳 **Payments** | StoreKit 2, RevenueCat and Superwall paywalls, Apple Pay, Stripe, Tap to Pay |
 | 🩺 **Health & fitness** | HealthKit, Apple Watch, Core Motion |
