@@ -1,6 +1,6 @@
 <div align="center">
   <a href="#-about-me">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1222,100:0f766e&height=200&section=header&text=Muhammad%20Asad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20iOS%20Engineer%20%7C%20Screen%20Time%20API%20%7C%20iOS%20%26%20Android%20%7C%2020%20Apps%20on%20App%20Store&descAlignY=62&descSize=16&descColor=99f6e4" />
+    <img width="100%" src="assets/header.svg" alt="Muhammad Asad, Senior iOS Engineer" />
   </a>
 </div>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#-about-me">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Senior+iOS+Engineer+%F0%9F%93%B1;20+Apps+on+the+App+Store;10+Screen+Time+apps+%C2%B7+6+Apple+entitlements;iOS+%2B+Android%3A+one+engineer%2C+both+stores;Swift+%7C+SwiftUI+%7C+UIKit+%7C+Objective-C;Screen+Time+API+%7C+CoreML+%7C+WidgetKit;On-device+ML+%7C+KYC+%7C+Fintech;AI-assisted%3A+Claude+Code+daily;Published+Author+on+Apple+Books+%F0%9F%93%98;Open+to+Remote+%26+Relocation+%F0%9F%8C%8D" alt="Typing SVG" />
+    <img src="assets/typing.svg" alt="Senior iOS Engineer. 20 apps on the App Store. Payments, health, AI, maps and focus. iOS and Android." />
   </a>
 </p>
 
@@ -22,16 +22,17 @@
 
 ## 👨‍💻 About Me
 
-> **I build iOS apps people open every day, and apps that help them put the phone down.**
+> **I take iOS apps from idea to the App Store. 20 shipped so far, for founders and teams in five countries.**
 
 Senior iOS engineer with **20 apps on the App Store**, 7 of them solo built, shipped for teams in the **US, UK, Ireland, Canada and Australia**. Apps I've worked on are used by **over a million people** in **50+ countries**. Native iOS is my core (Swift, SwiftUI, UIKit, Objective-C), and I build the Android side too when a founder needs both stores.
 
 | What I get hired for | |
 |---|---|
-| 📵 **Screen Time API** | Family Controls, ManagedSettings, DeviceActivityMonitor, custom shields. **10 apps, 6 entitlement approvals from Apple.** [How I work on it →](https://asadchattha.com/screen-time-ios-developer/) |
-| 🧠 **On-device AI** | Core ML + Vision for e-passport NFC, face match and liveness ([IDVKit](https://github.com/masadchattha/IDVKit)), local LLM + RAG. Nothing leaves the phone |
-| 💳 **Payments** | StoreKit 2, RevenueCat and Superwall paywalls, Apple Pay, Stripe, Tap to Pay |
-| 🩺 **Health & fitness** | HealthKit, Apple Watch, Core Motion |
+| 🚀 **Idea to App Store** | Founders who need one engineer from first screen to launch, and after. 7 apps built solo. [How it works →](https://asadchattha.com/ios-android-developer-for-founders/) |
+| 💳 **Payments** | StoreKit 2, RevenueCat and Superwall paywalls, Apple Pay, Stripe, Tap to Pay. [More →](https://asadchattha.com/fintech-ios-developer/) |
+| 🩺 **Health & fitness** | HealthKit, Apple Watch, Core Motion. [More →](https://asadchattha.com/healthkit-ios-developer/) |
+| 🧠 **On-device AI** | Core ML + Vision for e-passport NFC, face match and liveness ([IDVKit](https://github.com/masadchattha/IDVKit)), local LLM + RAG. Nothing leaves the phone. [More →](https://asadchattha.com/on-device-ai-ios-developer/) |
+| 📵 **Screen Time API** | Family Controls, ManagedSettings, DeviceActivityMonitor, custom shields. 10 apps, 6 entitlement approvals from Apple. [More →](https://asadchattha.com/screen-time-ios-developer/) |
 | 🔐 **Secure comms & maps** | E2E encrypted VoIP (RSA 4096, CallKit), offline MapKit tiles for 130K+ trails |
 | 🤖 **Android too** | Kotlin and Flutter. [Ebadah](https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486) shipped on both stores |
 
@@ -49,20 +50,20 @@ Every name below is a live App Store link — tap and check the reviews yourself
 | App | Rating | What I built |
 |-----|--------|--------------|
 | **[Athanify](https://apps.apple.com/app/athanify/id6759103699)** | ★ 5.0 | My own app · Prayer companion · Solo built, design to launch |
+| **[HiiKER](https://apps.apple.com/us/app/hiiker-the-hiking-maps-app/id1470810597)** | ★ 4.6 | 130K+ trails · Offline maps · Used by Mountain Rescue teams |
+| **[Pryvate](https://apps.apple.com/us/app/pryvate-messenger/id914948581)** | ★ 4.4 | E2E encrypted VoIP · RSA 4096-bit · 50+ countries |
+| **[Focus Bear](https://apps.apple.com/us/app/focus-bear/id1673296334)** | ★ 4.7 | ADHD productivity · Apple Watch · HealthKit |
 | **[Shelly](https://apps.apple.com/us/app/shelly-screen-time-control/id6757734582)** | ★ 5.0 | Screen Time control · Custom Shield UI · DeviceActivityMonitor |
+| **[Going Solo](https://apps.apple.com/us/app/going-solo-travel-friends/id1671515758)** | ★ 4.5 | Solo travel social network · Firebase · CoreLocation |
+| **[Peptify](https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148)** | ★ 4.2 | Medical tracker · On-device Vision OCR |
 | **[Ebadah](https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486)** | — | Islamic app blocker · iOS + Android · Flutter, native Kotlin blocking |
+| **[Plant Health](https://apps.apple.com/app/id6763390612)** | — | Plant diagnosis · RAG + local LLM · Vision · Solo built |
+| **[Officetree](https://apps.apple.com/us/app/id6444354321)** | — | Business phone · SIP VoIP · Stripe + Apple Pay |
 | **[DisConnect](https://apps.apple.com/us/app/disconnect/id6782908848)** | — | App blocker that rewards time off the phone · SwiftUI rebuild |
 | **[AppBlock](https://apps.apple.com/us/app/appblock-screen-time-control/id6761748366)** | — | App blocker · Location-based blocking · Strict mode |
-| **[HiiKER](https://apps.apple.com/us/app/hiiker-the-hiking-maps-app/id1470810597)** | ★ 4.6 | 130K+ trails · Offline maps · Used by Mountain Rescue teams |
-| **[Going Solo](https://apps.apple.com/us/app/going-solo-travel-friends/id1671515758)** | ★ 4.5 | Solo travel social network · Firebase · CoreLocation |
-| **[Focus Bear](https://apps.apple.com/us/app/focus-bear/id1673296334)** | ★ 4.7 | ADHD productivity · Apple Watch · HealthKit |
-| **[Pryvate](https://apps.apple.com/us/app/pryvate-messenger/id914948581)** | ★ 4.4 | E2E encrypted VoIP · RSA 4096-bit · 50+ countries |
-| **[Peptify](https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148)** | ★ 4.2 | Medical tracker · On-device Vision OCR |
-| **[Plant Health](https://apps.apple.com/app/id6763390612)** | — | Plant diagnosis · RAG + local LLM · Vision · Solo built |
 | **[Chapter](https://apps.apple.com/us/app/chapter-replace-a-bad-habit/id6757711400)** | — | Habit replacement · Screen Time · Gamification |
 | **[Bright Start](https://apps.apple.com/us/app/id6745139907)** | — | Morning routines · Camera light sensing · FamilyControls |
 | **[Block](https://apps.apple.com/us/app/id6752846663)** | — | NFC app blocking · ShieldConfiguration · Solo built |
-| **[Officetree](https://apps.apple.com/us/app/id6444354321)** | — | Business phone · SIP VoIP · Stripe + Apple Pay |
 | **[Reizor VR](https://apps.apple.com/us/app/reizor-vr/id6480111734)** | — | 360° video · Live VR concerts · Streaming |
 
 📖 Bonus: **[iOS Development using UIKit](https://books.apple.com/us/book/id6448717308)** — my 243-page book on Apple Books.
@@ -77,7 +78,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 
 **UI** SwiftUI · UIKit · WidgetKit · Live Activities · ARKit · Combine
 
-**Apple frameworks** Screen Time (Family Controls, ManagedSettings, DeviceActivityMonitor) · HealthKit · StoreKit 2 · MapKit & CoreLocation · Core NFC · Core ML & Vision · CallKit · AVFoundation · WatchKit
+**Apple frameworks** StoreKit 2 · HealthKit · Core ML & Vision · MapKit & CoreLocation · Core NFC · CallKit · AVFoundation · WatchKit · Screen Time (Family Controls, ManagedSettings, DeviceActivityMonitor)
 
 **On-device ML** Core ML · Create ML · Vision · PyTorch → Core ML conversion
 
