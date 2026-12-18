@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-> **I take iOS apps from idea to the App Store. 20 shipped so far, for founders and teams in five countries.**
+> **I take apps from idea to the App Store, iOS first and Android too. 20 shipped for founders and teams in five countries.**
 
 Senior iOS engineer with **20 apps on the App Store**, 7 of them solo built, shipped for teams in the **US, UK, Ireland, Canada and Australia**. Apps I've worked on are used by **over a million people** in **50+ countries**. Native iOS is my core (Swift, SwiftUI, UIKit, Objective-C), and I build the Android side too when a founder needs both stores.
 
@@ -35,6 +35,7 @@ Senior iOS engineer with **20 apps on the App Store**, 7 of them solo built, shi
 | 📵 **Screen Time API** | Family Controls, ManagedSettings, DeviceActivityMonitor, custom shields. 10 apps, 6 entitlement approvals from Apple. [More →](https://asadchattha.com/screen-time-ios-developer/) |
 | 🔐 **Secure comms & maps** | E2E encrypted VoIP (RSA 4096, CallKit), offline MapKit tiles for 130K+ trails |
 | 🤖 **Android too** | Kotlin and Flutter. [Ebadah](https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486) shipped on both stores |
+| 🌐 **Backend & web** | TypeScript, Go, Next.js, Supabase, Vercel, Neon. I built [athanify.com](https://athanify.com) and [stickonme.com](https://stickonme.com) |
 
 - 🤖 **AI-assisted engineering**: I ship with Claude Code daily and review every line
 - 📖 **Author**: *iOS Development using UIKit* (243 pages, Apple Books)
@@ -74,7 +75,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 
 ## 🛠️ Tech Stack
 
-**Languages** Swift · Objective-C · Kotlin · Dart · SQL · GraphQL
+**Languages** Swift · Objective-C · Kotlin · Dart · TypeScript · Go · SQL · GraphQL
 
 **UI** SwiftUI · UIKit · WidgetKit · Live Activities · ARKit · Combine
 
@@ -84,7 +85,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 
 **Payments** StoreKit 2 · RevenueCat · Superwall · Apple Pay · Stripe · Tap to Pay
 
-**Backend & tooling** Firebase · Supabase · AWS · Fastlane · Proxyman · Postman · TestFlight · App Store Connect · Figma · Claude Code
+**Backend & tooling** Firebase · Supabase · Neon · Vercel · Next.js · Node.js · AWS · Fastlane · Proxyman · Postman · TestFlight · App Store Connect · Figma · Claude Code
 
 <a href="#-tech-stack">
   <img src="https://skillicons.dev/icons?i=swift,firebase,supabase,git,github,aws,figma,postman&theme=dark" />
