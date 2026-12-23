@@ -9,12 +9,12 @@
   &nbsp;
   <a href="#-about-me"><img src="https://img.shields.io/badge/Open%20to%20Work-Remote%20%26%20Relocation-brightgreen?style=for-the-badge&logo=github" /></a>
   &nbsp;
-  <a href="#-about-me"><img src="https://img.shields.io/badge/20%20Apps-App%20Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
+  <a href="#-about-me"><img src="https://img.shields.io/badge/20%2B%20Apps-App%20Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
 </p>
 
 <p align="center">
   <a href="#-about-me">
-    <img src="assets/typing.svg" alt="Senior iOS Engineer. 20 apps on the App Store. Payments, health, AI, maps and focus. iOS and Android." />
+    <img src="assets/typing.svg" alt="Senior iOS Engineer. 20+ apps on the App Store. Payments, health, AI, maps and focus. iOS and Android." />
   </a>
 </p>
 
@@ -22,9 +22,9 @@
 
 ## 👨‍💻 About Me
 
-> **I take apps from idea to the App Store, iOS first and Android too. 20 shipped for founders and teams in five countries.**
+> **I take apps from idea to the App Store, iOS first and Android too. 20+ shipped for founders and teams in five countries.**
 
-Senior iOS engineer with **20 apps on the App Store**, 7 of them solo built, shipped for teams in the **US, UK, Ireland, Canada and Australia**. Apps I've worked on are used by **over a million people** in **50+ countries**. Native iOS is my core (Swift, SwiftUI, UIKit, Objective-C), and I build the Android side too when a founder needs both stores.
+Senior iOS engineer with **20+ apps on the App Store**, 7 of them solo built, shipped for teams in the **US, UK, Ireland, Canada and Australia**. Apps I've worked on are used by **over a million people** in **50+ countries**. Native iOS is my core (Swift, SwiftUI, UIKit, Objective-C), and I build the Android side too when a founder needs both stores.
 
 | What I get hired for | |
 |---|---|
@@ -125,6 +125,6 @@ the spirit of a different era of web design. Every one stays online.
 
 <div align="center">
   <a href="#-connect">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4361ee,100:0d1117&height=100&section=footer" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0b1938&height=100&section=footer" />
   </a>
 </div>
