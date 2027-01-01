@@ -56,7 +56,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 | **[Focus Bear](https://apps.apple.com/us/app/focus-bear/id1673296334)** | ★ 4.7 | ADHD productivity · Apple Watch · HealthKit |
 | **[Shelly](https://apps.apple.com/us/app/shelly-screen-time-control/id6757734582)** | ★ 5.0 | Screen Time control · Custom Shield UI · DeviceActivityMonitor |
 | **[Going Solo](https://apps.apple.com/us/app/going-solo-travel-friends/id1671515758)** | ★ 4.5 | Solo travel social network · Firebase · CoreLocation |
-| **[Peptify](https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148)** | ★ 4.2 | Medical tracker · On-device Vision OCR |
+| **[Peptify](https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148)** | ★ 4.2 | Peptide and health tracker · Apple Health sync · Superwall paywall |
 | **[Ebadah](https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486)** | — | Islamic app blocker · iOS + Android · Flutter, native Kotlin blocking |
 | **[Plant Health](https://apps.apple.com/app/id6763390612)** | — | Plant diagnosis · RAG + local LLM · Vision · Solo built |
 | **[Officetree](https://apps.apple.com/us/app/id6444354321)** | — | Business phone · SIP VoIP · Stripe + Apple Pay |
@@ -64,7 +64,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 | **[AppBlock](https://apps.apple.com/us/app/appblock-screen-time-control/id6761748366)** | — | App blocker · Location-based blocking · Strict mode |
 | **[Chapter](https://apps.apple.com/us/app/chapter-replace-a-bad-habit/id6757711400)** | — | Habit replacement · Screen Time · Gamification |
 | **[Bright Start](https://apps.apple.com/us/app/id6745139907)** | — | Morning routines · Camera light sensing · FamilyControls |
-| **[Block](https://apps.apple.com/us/app/id6752846663)** | — | NFC app blocking · ShieldConfiguration · Solo built |
+| **[Block](https://apps.apple.com/us/app/id6752846663)** | — | NFC app blocking · ShieldConfiguration · Built from zero to release |
 | **[Reizor VR](https://apps.apple.com/us/app/reizor-vr/id6480111734)** | — | 360° video · Live VR concerts · Streaming |
 
 📖 Bonus: **[iOS Development using UIKit](https://books.apple.com/us/book/id6448717308)** — my 243-page book on Apple Books.
@@ -79,7 +79,7 @@ Every name below is a live App Store link — tap and check the reviews yourself
 
 **UI** SwiftUI · UIKit · WidgetKit · Live Activities · ARKit · Combine
 
-**Apple frameworks** StoreKit 2 · HealthKit · Core ML & Vision · MapKit & CoreLocation · Core NFC · CallKit · AVFoundation · WatchKit · Screen Time (Family Controls, ManagedSettings, DeviceActivityMonitor)
+**Apple frameworks** StoreKit 2 · HealthKit · Core ML & Vision · MapKit & CoreLocation · Core NFC · PassKit (Apple Wallet passes) · CallKit · AVFoundation · WatchKit · Screen Time (Family Controls, ManagedSettings, DeviceActivityMonitor)
 
 **On-device ML** Core ML · Create ML · Vision · PyTorch → Core ML conversion
 
