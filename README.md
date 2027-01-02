@@ -39,7 +39,7 @@ Senior iOS engineer with **20+ apps on the App Store**, 7 of them solo built, sh
 
 - 🤖 **AI-assisted engineering**: I ship with Claude Code daily and review every line
 - 📖 **Author**: *iOS Development using UIKit* (243 pages, Apple Books)
-- 🤝 **Open source**: SwifterSwift contributor (14.9K★), maintainer of IDVKit
+- 🤝 **Open source**: maintainer of [IDVKit](https://github.com/masadchattha/IDVKit)
 - 🌍 Lahore, Pakistan (UTC+5) · Remote & relocation · [asadchattha.com](https://asadchattha.com)
 
 ---
